@@ -1,10 +1,10 @@
 Attimo fan helper (formerly Oriel's, and before that LocalNook's): where this source tree came from
 
-Repository commit:   435a07b8b1337390c9a42f0deeedba0403684553
-Commit date:         2026-11-19T14:29:06-05:00
-Commit subject:      Helper source README: Attimo's version numbers began again at 0.1.0 too, and the tags tell the three name lines apart
+Repository commit:   05f0af1e9c610a841bad226f58b3822367f1abea
+Commit date:         2026-12-05T22:42:57-05:00
+Commit subject:      0.1.1 records: the owner approved the draft wording as written
 Tagged:              (no tag)
-Attimo version:      0.1.0 (the VERSION file at that commit; not an Oriel or LocalNook number: Attimo's numbering began again at 0.1.0)
+Attimo version:      0.1.1 (the VERSION file at that commit; not an Oriel or LocalNook number: Attimo's numbering began again at 0.1.0)
 Helper wire revision: 4 (Sources/AttimoShared/HelperWire.swift)
 
 Every file in this tree is a tracked file of that commit, byte for byte, except
@@ -23,5 +23,5 @@ Where each part comes from (repository path -> path in this tree):
   scripts/helper-source/{README.md,NOTICE,build-helper.sh,mpl-README.md}
                                                     -> README.md, NOTICE, build-helper.sh, mpl/README.md
 
-Made by: scripts/make-helper-source.sh --commit 435a07b8b1337390c9a42f0deeedba0403684553
+Made by: scripts/make-helper-source.sh --commit 05f0af1e9c610a841bad226f58b3822367f1abea
 A tree made from the same commit has the same MANIFEST.sha256.
